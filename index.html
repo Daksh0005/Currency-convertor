@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/7.2.1/css/flag-icons.min.css"/>
+</head>
+<body>
+    <div class="main">
+        <div class="heading">
+            <p>Currency Convertor</p>
+            <p>By Daksh Arora</p>
+        </div>
+
+        <form>
+            <label>
+                <p>Enter amount:-</p>
+                <input type="number" class="amountBox" placeholder="100">
+            </label>
+
+            <div class="part">
+                <!-- FROM -->
+                <div class="from">
+                    <p class="Comment">From</p>
+                    <div class="currency">
+                        <span class="image imgF"></span>
+                        <select class="fromBox"></select>
+                    </div>
+                </div>
+
+                <!-- EXCHANGE ICON -->
+                <i class="fa-solid fa-arrow-right-arrow-left" style="color: #CBD5E1"></i>
+
+                <!-- TO -->
+                <div class="to">
+                    <p class="Comment">To</p>
+                    <div class="currency">
+                        <span class="image imgT"></span>
+                        <select class="toBox"></select>
+                    </div>
+                </div>
+            </div>
+
+            <button class="Submit">Get your exchange value</button>
+            <div class="result">Your exchange</div>
+        </form>
+    </div>
+    <script src="country.js"></script>
+    <script src="code.js"></script>
+</body>
+</html>
